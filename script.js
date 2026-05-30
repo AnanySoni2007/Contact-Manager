@@ -97,6 +97,10 @@ function addContact() {
     alert("Please enter a name.");
     return;
   }
+  if ((phone === "" && email === "")) {
+    alert("Please enter at least one contact method.");
+    return;
+  }
 
   if (editingIndex === -1) {
     // Not editing — add a brand-new contact to the array
